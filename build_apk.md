@@ -17,7 +17,7 @@
 ## Building
 
   * Build the apk file
-    * <code>docker run -t jedie/buildozer -v ${PWD}:/buildozer/ buildozer --verbose android release
+    * <code>docker run -v ${PWD}:/buildozer/ -t jedie/buildozer buildozer --verbose android release
 </code>
 
   * sign the apk file
